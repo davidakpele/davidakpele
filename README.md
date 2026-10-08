@@ -124,7 +124,7 @@ I'm a passionate Software Engineer with 10+ years of hands-on experience across 
 * PostgreSQL ⭐⭐⭐⭐⭐
 * MySQL ⭐⭐⭐⭐⭐ 
 * MongoDB ⭐⭐⭐
-* MMSQL ⭐⭐⭐⭐⭐ 
+* MSSQL ⭐⭐⭐⭐⭐ 
 * Oracle ⭐⭐⭐⭐ 
 * Neo4j ⭐⭐⭐
 * Redis (Caching, Sessions, Rate Limiting) ⭐⭐⭐⭐⭐ 
