@@ -49,7 +49,11 @@
 
 ## About Me
 
-I'm a passionate Software Engineer with 10+ years of hands-on experience across backend engineering, fintech systems, geospatial platforms, AI/ML, and DevOps. I enjoy building scalable, secure, and resilient systems with clean code and real-world impact. 
+I'm a passionate Software Engineer with 10+ years of hands-on experience designing and building scalable software solutions across backend engineering, fintech, distributed systems, geospatial technologies, Artificial Intelligence (AI), and Machine Learning (ML).
+
+My interests and technical experience span AI-powered applications, intelligent automation, robotics, autonomous systems, drone technologies, real-time data processing, and cloud infrastructure. I enjoy exploring how software, intelligent systems, and emerging technologies can work together to solve complex real-world problems.
+
+I focus on building secure, resilient, and high-performance systems with clean architecture, maintainable code, and a strong emphasis on engineering excellence, innovation, and practical impact.
 
 ## What I Do
 
